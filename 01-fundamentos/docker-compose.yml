@@ -1,0 +1,11 @@
+
+services:
+  frontend:
+    image: vue3_app:latest
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: vue3_app
+    ports:
+      - "8080:8080"
+    restart: unless-stopped
